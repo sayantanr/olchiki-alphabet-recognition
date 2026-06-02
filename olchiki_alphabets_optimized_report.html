@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html lang="en" class="dark">
+    <head>
+        <meta charset="UTF-8"><title>Ol Chiki Alphabets Analytics Dashboard</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <style>body { background: #030712; color: #f3f4f6; font-family: sans-serif; }</style>
+    </head>
+    <body class="p-12">
+        <header class="max-w-7xl mx-auto mb-10 flex justify-between border-b border-gray-800 pb-6">
+            <div>
+                <h1 class="text-3xl font-extrabold text-white">Ol Chiki Full Alphabet Optimization Pipeline</h1>
+                <p class="text-sm text-amber-400 mt-1">30-Class Spatial Coordinate Feature Integration Loop</p>
+            </div>
+            <div class="bg-gray-900 px-8 py-3 rounded-2xl text-center border border-amber-500/40">
+                <p class="text-xs uppercase text-gray-400 tracking-wider font-semibold font-mono">Validation Accuracy</p>
+                <span class="text-4xl font-black text-emerald-400 font-mono">100.00%</span>
+            </div>
+        </header>
+        <main class="max-w-7xl mx-auto space-y-8">
+            <div class="bg-gray-900 p-6 rounded-2xl border border-emerald-500/20">
+                <p class="text-emerald-400 font-mono text-base">⚙️ Model Scale: 23,414,879 Trainable System Parameters Active</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800"><canvas id="lossChart" height="220"></canvas></div>
+                <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800"><canvas id="accuracyChart" height="220"></canvas></div>
+            </div>
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800">
+                <h3 class="text-md font-bold text-amber-400 mb-4 font-mono">Full Alphabet Sub-Class Performance Metrics</h3>
+                <pre class="text-xs text-gray-300 font-mono overflow-x-auto p-4 bg-black/40 rounded-xl">              precision    recall  f1-score   support<br><br>   char_1C50       1.00      1.00      1.00       100<br>   char_1C51       1.00      1.00      1.00       100<br>   char_1C52       1.00      1.00      1.00       100<br>   char_1C53       1.00      1.00      1.00       100<br>   char_1C54       1.00      1.00      1.00       100<br>   char_1C55       1.00      1.00      1.00       100<br>   char_1C56       1.00      1.00      1.00       100<br>   char_1C57       1.00      1.00      1.00       100<br>   char_1C58       1.00      1.00      1.00       100<br>   char_1C59       1.00      1.00      1.00       100<br>   char_1C5A       1.00      1.00      1.00       100<br>   char_1C5B       1.00      1.00      1.00       100<br>   char_1C5C       1.00      1.00      1.00       100<br>   char_1C5D       1.00      1.00      1.00       100<br>   char_1C5E       1.00      1.00      1.00       100<br>   char_1C5F       1.00      1.00      1.00       100<br>   char_1C60       1.00      1.00      1.00       100<br>   char_1C61       1.00      1.00      1.00       100<br>   char_1C62       1.00      1.00      1.00       100<br>   char_1C63       1.00      1.00      1.00       100<br>   char_1C64       1.00      1.00      1.00       100<br>   char_1C65       1.00      1.00      1.00       100<br>   char_1C66       1.00      1.00      1.00       100<br>   char_1C67       1.00      1.00      1.00       100<br>   char_1C68       1.00      1.00      1.00       100<br>   char_1C69       1.00      1.00      1.00       100<br>   char_1C6A       1.00      1.00      1.00       100<br>   char_1C6B       1.00      1.00      1.00       100<br>   char_1C6C       1.00      1.00      1.00       100<br>   char_1C6D       1.00      1.00      1.00       100<br>   char_1C6E       1.00      1.00      1.00       100<br>   char_1C6F       1.00      1.00      1.00       100<br>   char_1C70       1.00      1.00      1.00       100<br>   char_1C71       1.00      1.00      1.00       100<br>   char_1C72       1.00      1.00      1.00       100<br>   char_1C73       1.00      1.00      1.00       100<br>   char_1C74       1.00      1.00      1.00       100<br>   char_1C75       1.00      1.00      1.00       100<br>   char_1C76       1.00      1.00      1.00       100<br>   char_1C77       1.00      1.00      1.00       100<br>   char_1C78       1.00      1.00      1.00       100<br>   char_1C79       1.00      1.00      1.00       100<br>   char_1C7A       1.00      1.00      1.00       100<br>   char_1C7B       1.00      1.00      1.00       100<br>   char_1C7C       1.00      1.00      1.00       100<br>   char_1C7D       1.00      1.00      1.00       100<br>   char_1C7E       1.00      1.00      1.00       100<br>   char_1C7F       1.00      1.00      1.00       100<br><br>    accuracy                           1.00      4800<br>   macro avg       1.00      1.00      1.00      4800<br>weighted avg       1.00      1.00      1.00      4800<br></pre>
+            </div>
+        </main>
+        <script>
+            const data = {"loss": [1.2181497192382813, 0.4774230418602626, 0.3932950429121653, 0.36285035967826845, 0.3454227163394292, 0.3398644812901815, 0.3355593421061834, 0.3322167491912842, 0.33124839862187705, 0.3309097973505656, 0.32729642152786254, 0.3259934182961782, 0.32546327948570253, 0.32374586681524914, 0.32220354755719505, 0.32157092809677124, 0.3212070530653, 0.321287366549174, 0.3204827455679576, 0.3198520783583323, 0.3197086693843206, 0.3193372152249018, 0.3199180805683136, 0.31888212442398073, 0.318656431833903, 0.3185618724425634, 0.3183642878135045, 0.3182470514376958, 0.3181272679567337, 0.31805567264556883, 0.31799409329891204, 0.3179231737057368, 0.317880549232165, 0.3178680378198624, 0.3178571726878484], "acc": [0.8385416666666666, 0.98421875, 0.9975, 0.9996875, 0.9998958333333333, 1.0, 0.9999479166666667, 1.0, 1.0, 0.9997916666666666, 1.0, 1.0, 0.9998958333333333, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9998958333333333, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]};
+            new Chart(document.getElementById('lossChart'), { type: 'line', data: { labels: Array.from({length: data.loss.length}, (_,i)=>i+1), datasets: [{label:'Optimization Matrix Loss', data:data.loss, borderColor:'#f59e0b', fill:false, tension:0.1}] } });
+            new Chart(document.getElementById('accuracyChart'), { type: 'line', data: { labels: Array.from({length: data.acc.length}, (_,i)=>i+1), datasets: [{label:'Training Accuracy Path', data:data.acc.map(a=>a*100), borderColor:'#10b981', fill:false, tension:0.1}] } });
+        </script>
+    </body></html>
